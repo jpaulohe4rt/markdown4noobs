@@ -11,6 +11,7 @@
 00. [Quebra de Linha](#Quebra-de-Linha)
 00. [Parágrafo](#Parágrafo)
 00. [Blackquotes](#Blackquotes)
+00. [Alertas do GitHub](#Alertas-do-GitHub)
 00. [Lista Ordenadas](#Lista-Ordenadas)
 00. [Lista Ordenadas Simplificada](#Lista-Ordenadas-Simplificada)
 00. [Lista Desordenadas](#Lista-Desordenadas)
@@ -382,6 +383,50 @@ HTML:
     
 
     
+# Alertas do GitHub
+
+Os alertas do GitHub são uma extensão dos blockquotes que permite destacar trechos importantes do texto com cores e ícones diferentes. Existem cinco tipos de alerta: `NOTE`, `TIP`, `IMPORTANT`, `WARNING` e `CAUTION`.
+
+----
+
+## Veja como fazer:
+
+> [!NOTE]
+> Destaque informações úteis que os leitores devem saber, mesmo que leiam o texto rapidamente.
+
+> [!TIP]
+> Sugira dicas opcionais que ajudem o leitor a concluir uma tarefa com mais facilidade.
+
+> [!IMPORTANT]
+> Compartilhe informações cruciais, necessárias para que o leitor atinja seu objetivo.
+
+> [!WARNING]
+> Chame a atenção imediata do leitor para algo que pode causar problemas.
+
+> [!CAUTION]
+> Avise sobre riscos e consequências negativas de uma determinada ação.
+
+Sintaxe usada:
+
+````markdown
+> [!NOTE]
+> Destaque informações úteis que os leitores devem saber, mesmo que leiam o texto rapidamente.
+
+> [!TIP]
+> Sugira dicas opcionais que ajudem o leitor a concluir uma tarefa com mais facilidade.
+
+> [!IMPORTANT]
+> Compartilhe informações cruciais, necessárias para que o leitor atinja seu objetivo.
+
+> [!WARNING]
+> Chame a atenção imediata do leitor para algo que pode causar problemas.
+
+> [!CAUTION]
+> Avise sobre riscos e consequências negativas de uma determinada ação.
+````
+
+----
+
 # Lista Ordenadas
 Como o nome deixa explícito, é possível criar listas ordenadas numericamente.
 
