@@ -30,6 +30,8 @@
 
 > Os "headings" são como h no html, mas no "markdown" utilizamos #.
 
+> Além de montar um sumário manual com links, como o deste guia, o GitHub também gera um **sumário automático** chamado **Outline** para qualquer arquivo `.md`. Ele é criado automaticamente a partir dos cabeçalhos (`#`) do documento. Para usá-lo, abra o arquivo no GitHub e clique no ícone de sumário (**Outline**), no canto superior direito da visualização do arquivo.
+
 ----
 
 ## Veja como fazer:
